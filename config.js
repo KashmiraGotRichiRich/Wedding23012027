@@ -85,7 +85,7 @@ window.WEDDING_CONFIG = {
         {
             id: "wedding",
             title: "Shubh Vivah (The Wedding Ceremony)",
-            tagline: "Sacred seven vows around holy fire, dinner & Phere in taroon ki chaon",
+            tagline: "Sacred seven vows around holy fire, dinner & Vidai in taaron ki chaav mein",
             date: "Saturday, 23rd January 2027",
             time: "7:00 PM onwards",
             hall: "Sapphire Hall",
@@ -93,14 +93,13 @@ window.WEDDING_CONFIG = {
             address: "31/7, Pacific Business Park, Sahibabad Industrial Area Site 4, Sahibabad, UP – 201010",
             colorAccent: "#991B1B",
             image: "assets/images/ceremony-wedding.jpg?v=3",
-            specialHighlight: "✨ “Phere in taroon ki chaon” ✨",
             scheduleTimeline: [
                 { time: "8:00 PM", text: "Arrival of Baraat" },
                 { time: "9:00 PM", text: "Royal Wedding Dinner" },
-                { time: "Late Night", text: "Phere in taroon ki chaon 🌙" }
+                { time: "Late Night", text: "Vidai in taaron ki chaav mein 🌙" }
             ],
             mapUrl: "https://maps.google.com/?q=SK+KLYDE+GRAND,+31/7,+Pacific+Business+Park,+Sahibabad+Industrial+Area+Site+4,+Sahibabad,+UP+201010",
-            googleCalendarUrl: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kashmira+%26+Richi+-+Wedding+Ceremony+(Shubh+Vivah)&dates=20270123T133000Z/20270123T203000Z&details=Wedding+Ceremony+at+Sapphire+Hall,+SK+KLYDE+GRAND.+Arrival+of+Baraat+8PM,+Royal+Wedding+Dinner+9PM,+Late+Night+Phere+in+taroon+ki+chaon&location=SK+KLYDE+GRAND+Sahibabad"
+            googleCalendarUrl: "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kashmira+%26+Richi+-+Wedding+Ceremony+(Shubh+Vivah)&dates=20270123T133000Z/20270123T203000Z&details=Wedding+Ceremony+at+Sapphire+Hall,+SK+KLYDE+GRAND.+Arrival+of+Baraat+8PM,+Royal+Wedding+Dinner+9PM,+Late+Night+Vidai+in+taaron+ki+chaav+mein&location=SK+KLYDE+GRAND+Sahibabad"
         }
     ],
 
